@@ -2745,20 +2745,23 @@ footer {
         .footer-menu-column {
             max-width: 13.4rem;
 
-            &:nth-child(5n + 1) h3 a {
+            &:nth-child(6n + 1) h3 a {
                 color: $color-green;
             }
-            &:nth-child(5n + 2) h3 a {
+            &:nth-child(6n + 2) h3 a {
 
                 color: $color-pink;
             }
-            &:nth-child(5n + 3) h3 a {
+            &:nth-child(6n + 3) h3 a {
                 color: $color-blue-light;
             }
-            &:nth-child(5n + 4) h3 a {
+            &:nth-child(6n + 4) h3 a {
                 color: $color-yellow;
             }
-            &:nth-child(5n + 5) h3 a {
+            &:nth-child(6n + 5) h3 a {
+                color: $color-orange;
+            }
+            &:nth-child(6n + 6) h3 a {
                 color: $color-lilac;
             }
         }
