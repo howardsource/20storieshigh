@@ -2746,17 +2746,17 @@ footer {
             max-width: 13.4rem;
 
             &:nth-child(6n + 1) h3 a {
-                color: $color-green;
+                color: $color-yellow;
             }
             &:nth-child(6n + 2) h3 a {
 
-                color: $color-pink;
+                color: $color-green;
             }
             &:nth-child(6n + 3) h3 a {
-                color: $color-blue-light;
+                color: $color-pink;
             }
             &:nth-child(6n + 4) h3 a {
-                color: $color-yellow;
+                color: $color-blue-light;
             }
             &:nth-child(6n + 5) h3 a {
                 color: $color-orange;

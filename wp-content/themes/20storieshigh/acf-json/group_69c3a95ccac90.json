@@ -26,7 +26,7 @@
             "name": "thumbnail",
             "aria-label": "",
             "type": "image",
-            "instructions": "",
+            "instructions": "Optimum image size: 840 \u00d7 672px (5:4 ratio)",
             "required": 1,
             "conditional_logic": 0,
             "wrapper": {
@@ -91,7 +91,7 @@
             "name": "banner_image",
             "aria-label": "",
             "type": "image",
-            "instructions": "",
+            "instructions": "Optimum image size: 1920 \u00d7 1080px (16:9 ratio)",
             "required": 1,
             "conditional_logic": 0,
             "wrapper": {
@@ -237,5 +237,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1776076757
+    "modified": 1795791312
 }

@@ -26,7 +26,7 @@
             "name": "thumbnail",
             "aria-label": "",
             "type": "image",
-            "instructions": "",
+            "instructions": "Optimum image size: 656 \u00d7 396px",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -87,5 +87,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1772640364
+    "modified": 1795791312
 }

@@ -16,11 +16,9 @@
 				<p>Sign up to hear about new shows, creative projects, workshops, opportunities, events and all the good stuff happening across the 20 Stories High community.</p>
 				<p>Whether you&rsquo;ve seen a show, joined a project, worked with us, or you&rsquo;re just curious.</p>
 			<?php endif; ?>
-			<form class="newsletter-form">
-				<label class="screen-reader-text" for="newsletter-email">Email address</label>
-				<input id="newsletter-email" type="email" name="email" placeholder="Email address" required>
-				<button type="submit">Sign Up</button>
-			</form>
+			<div class="large-button-link">
+				<a href="<?= esc_url(home_url('/newsletter-signup')); ?>" class="button">Sign Up Here</a>
+			</div>
 		</div>	
 	</div>
 </section>

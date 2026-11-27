@@ -48,7 +48,7 @@
                     "name": "image",
                     "aria-label": "",
                     "type": "image",
-                    "instructions": "",
+                    "instructions": "Optimum image size: 1920 \u00d7 1080px (16:9 ratio)",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -228,5 +228,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1774366468
+    "modified": 1795791312
 }

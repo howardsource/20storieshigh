@@ -2741,16 +2741,16 @@ footer #footer-menu .footer-menu-column {
   max-width: 13.4rem;
 }
 footer #footer-menu .footer-menu-column:nth-child(6n+1) h3 a {
-  color: #A1EF8E;
+  color: #FEEA50;
 }
 footer #footer-menu .footer-menu-column:nth-child(6n+2) h3 a {
-  color: #F2AFC6;
+  color: #A1EF8E;
 }
 footer #footer-menu .footer-menu-column:nth-child(6n+3) h3 a {
-  color: #9CD9F6;
+  color: #F2AFC6;
 }
 footer #footer-menu .footer-menu-column:nth-child(6n+4) h3 a {
-  color: #FEEA50;
+  color: #9CD9F6;
 }
 footer #footer-menu .footer-menu-column:nth-child(6n+5) h3 a {
   color: #FA7E61;
